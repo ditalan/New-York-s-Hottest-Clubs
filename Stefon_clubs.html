@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stefon's List</title>
+</head>
+<body>
+    <h1>These places have everything</h1>
+    <p>Here for you is the <big>Stefon's List</big>, as presented in the
+        <a href="https://youtu.be/pfJBaEqYya4?si=077mq5TM4qTCqNsB">Weekend Update</a>.
+    </p>
+
+    <details>
+        <summary><b>Table Tools</b></summary>
+
+        <details>
+            <summary>Graph</summary>
+            <form>
+                <h4>X axis</h5>
+                <label>
+                    <input type="radio" name="graph_location" id="graph_location">
+                    Location type
+                </label><br>
+                <label>
+                    <input type="radio" name="graph_promoter" id="graph_promoter">
+                    Promoter
+                </label>
+                    
+                <h4>Y axis</h5>
+                <label>
+                    <input type="checkbox" name="graph_capacity_mx" id="graph_capacity_mx">
+                    Max capacity
+                </label><br>
+                <label>
+                    <input type="checkbox" name="graph_capacity_mn" id="graph_capacity_mn">
+                    Min capacity
+                </label><br>
+                <label>
+                    <input type="checkbox" name="graph_clb_n" id="graph_clb_n">
+                    Number of clubs
+                </label>
+                <p>
+                    <input type="button" value="Display" name="graph_apply" id="graph_apply">
+                </p>
+                <p>
+                    Место для графика
+                </p>
+            </form>
+        </details>
+
+        <details>
+            <summary>Filter</summary>
+            <form>
+                <p><label>
+                    Club (name)
+                    <input type="text" name="filter_clb" id="filter_clb">
+                </label></p>
+                <p><label>
+                    Promoter
+                    <input type="text"  name="filter_promoter" id="filter_promoter">
+                </label></p>
+                <p><label>
+                    Description
+                    <input type="text"  name="filter_desc" id="filter_desc">
+                </label></p>
+                <p><label>
+                    Key elements
+                    <input type="text"  name="filter_elements" id="filter_elements">
+                </label></p>
+                <p><label>
+                    Special feature
+                    <input type="text"  name="filter_feature" id="filter_feature">
+                </label></p>
+                <p>
+                    Capacity:
+                    <label>
+                        from <input type="number"  name="filter_capacity_from" id="filter_capacity_from">
+                        to <input type="number"  name="filter_capacity_from" id="filter_capacity_to">
+                    </label>
+                </p>
+                <p><label>
+                    Location type:
+                    <input type="text" name="filter_type" id="filter_type">
+                </label></p>
+                <input type="button" value="Apply" name="filter_apply" id="filter_apply">
+            </form>
+        </details>
+
+        <details>
+            <summary>Sort</summary>
+            <p>
+                First level:
+                <select name="l1_sort" id="l1_sort">
+                    <option value="skip">—</option>
+                    <option value="club">club</option>
+                    <option value="promoter">promoter</option>
+                    <option value="desc">description</option>
+                    <option value="elements">key elements</option>
+                    <option value="feature">special feature</option>
+                    <option value="capacity">capacity</option>
+                    <option value="type">location type</option>
+                </select>
+                <input type="checkbox" name="l1_desc" id="l1_desc"> descending
+            </p>
+            <p>
+                Second level:
+                <select name="l2_sort" id="l2_sort">
+                    <option value="skip">—</option>
+                    <option value="club">club</option>
+                    <option value="promoter">promoter</option>
+                    <option value="desc">description</option>
+                    <option value="elements">key elements</option>
+                    <option value="feature">special feature</option>
+                    <option value="capacity">capacity</option>
+                    <option value="type">location type</option>
+                </select>
+                <input type="checkbox" name="l2_desc" id="l2_desc"> descending
+            </p>
+            <p>
+                Third level:
+                <select name="l3_sort" id="l3_sort">
+                    <option value="skip">—</option>
+                    <option value="club">club</option>
+                    <option value="promoter">promoter</option>
+                    <option value="desc">description</option>
+                    <option value="elements">key elements</option>
+                    <option value="feature">special feature</option>
+                    <option value="capacity">capacity</option>
+                    <option value="type">location type</option>
+                </select>
+                <input type="checkbox" name="l3_desc" id="l3_desc"> descending
+                <p><input type="button" value="Apply" name="sort_apply" id="sort_apply"></p>
+            </p>
+        </details>
+    </details>
+    <br>
+
+    <table border="1" cellpadding="3" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Club</th>
+                <th>Promoter</th>
+                <th>Short desc</th>
+                <th>Key elements</th>
+                <th>E<big><sup>x</sup></big>T<big><sub>r</sub></big>A <br>special feature</th>
+                <th>Capacity</th>
+                <th>Location type</th>
+
+                <!-- <th>Max capacity</th>
+                <th>Avg wait (min)</th>
+                <th>Main activity</th>
+                <th>Location type</th> -->
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Crease</td>
+                <td>Oakley</td>
+                <td>Legacy party</td>
+                <td>lights, psychos, Furbies, Mozart babies, soap-beards</td>
+                <td>soap-beards</td>
+                <td>200</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>Wesh</td>
+                <td>Ichiaku</td>
+                <td>WTF hotspot</td>
+                <td>trance, stilts, puke music, albino, Teddy-G people</td>
+                <td>stumpy arms</td>
+                <td>150</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>Twice</td>
+                <td>(owner)</td>
+                <td>Rabbi greeter club</td>
+                <td>gauze, barkers, afros, human hydrants</td>
+                <td>red pants</td>
+                <td>300</td>
+                <td>indoor</td>
+            </tr>
+            <tr>
+                <td>Slice</td>
+                <td>Gay Liotta</td>
+                <td>Gone wild</td>
+                <td>twinks, gypsies, men in dresses, bodega cat, puppets</td>
+                <td>Alf trench</td>
+                <td>250</td>
+                <td>warehouse</td>
+            </tr>
+            <tr>
+                <td>Taste</td>
+                <td>Griffith</td>
+                <td>No bouncer</td>
+                <td>ice sculptures, winos, German smurfs, mascara bear, DJ Baby</td>
+                <td>300-lb baby DJ</td>
+                <td>120</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>Slash</td>
+                <td>—</td>
+                <td>Edgy club</td>
+                <td>glass, steam, bear traps, Black GW, bathmats</td>
+                <td>midgets on floor</td>
+                <td>180</td>
+                <td>warehouse</td>
+            </tr>
+            <tr>
+                <td>Trash</td>
+                <td>Pierre</td>
+                <td>Meatpacking spot</td>
+                <td>clones, freaks, sneezing, Russian on cell, open door</td>
+                <td>Cosby face</td>
+                <td>400</td>
+                <td>warehouse</td>
+            </tr>
+            <tr>
+                <td>Gush</td>
+                <td>Dunaway</td>
+                <td>Fantasy world</td>
+                <td>geeks, sherpas, Jamaican nurse, broken mirrors, Slip'n Slide kid</td>
+                <td>knees like biscuits</td>
+                <td>220</td>
+                <td>warehouse</td>
+            </tr>
+            <tr>
+                <td>Push</td>
+                <td>(various)</td>
+                <td>Strange acts</td>
+                <td>ghosts, banjos, politician cameo, stuck-up kitten, Furkels</td>
+                <td>Fat Urkel</td>
+                <td>160</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>Ounce</td>
+                <td>—</td>
+                <td>River club</td>
+                <td>cholos, cute crowd, sheepdog, karate puppets</td>
+                <td>puppets hi-ya</td>
+                <td>80</td>
+                <td>river</td>
+            </tr>
+            <tr>
+                <td>Oooooontz</td>
+                <td>Tranderson</td>
+                <td>Lower dump</td>
+                <td>schizos, kite fans, Blingo</td>
+                <td>Black Ringo</td>
+                <td>60</td>
+                <td>alley</td>
+            </tr>
+            <tr>
+                <td>Blitzen</td>
+                <td>—</td>
+                <td>Holiday chaos</td>
+                <td>jacked albinos, piercer babies, homeless Elmos, coked frogs</td>
+                <td>human parking cone</td>
+                <td>500</td>
+                <td>rooftop</td>
+            </tr>
+            <tr>
+                <td>Booooooooof</td>
+                <td>Snoozin' Lucci</td>
+                <td>24/7 puke party</td>
+                <td>pugs, geezers, doo-wop, wise turtle, Gizblow gremlin</td>
+                <td>Gizblow kiss</td>
+                <td>90</td>
+                <td>abandoned</td>
+            </tr>
+            <tr>
+                <td>Hooyagoosy…</td>
+                <td>Fuji Houser</td>
+                <td>Built on dare</td>
+                <td>stun guns, mole people, freezing air, Jewish cupids</td>
+                <td>Jupids</td>
+                <td>70</td>
+                <td>rooftop</td>
+            </tr>
+            <tr>
+                <td>Uhhhhh</td>
+                <td>Baloney Danza</td>
+                <td>Bi-curious beach</td>
+                <td>split kicks, pachucos, expired Lunchables, odd cast</td>
+                <td>Drooly-Lips kid</td>
+                <td>300</td>
+                <td>outdoor</td>
+            </tr>
+            <tr>
+                <td>SPICY</td>
+                <td>Diamond</td>
+                <td>Dumpster bitchfest</td>
+                <td>sand worms, geishas, rock-eaters, adult classes, subway bags</td>
+                <td>train sandwich</td>
+                <td>140</td>
+                <td>dumpster</td>
+            </tr>
+            <tr>
+                <td>Mmhmmm</td>
+                <td>Melvin</td>
+                <td>Active crime scene</td>
+                <td>stickballs, pickpockets, Cookie Crisp, line-cutters</td>
+                <td>mistaken celeb</td>
+                <td>110</td>
+                <td>street</td>
+            </tr>
+            <tr>
+                <td>[quacks]</td>
+                <td>Rasta</td>
+                <td>Haunted synagogue</td>
+                <td>brooms, scrunchies, shaved lion, extinguisher prize</td>
+                <td>Alka-Seltzer foam</td>
+                <td>200</td>
+                <td>synagogue</td>
+            </tr>
+            <tr>
+                <td>Heeyyyyy!</td>
+                <td>Fat Sajak</td>
+                <td>Parade hotspot</td>
+                <td>tweekers, Spud Webb, child, treadmill Russian, bulldog bouncer</td>
+                <td>password: dia-beat-us</td>
+                <td>350</td>
+                <td>street</td>
+            </tr>
+            <tr>
+                <td>[bleats]</td>
+                <td>Menorah</td>
+                <td>Seasonal psych ward</td>
+                <td>kiwis, Spud Webb, Cleo Awards, holiday screening</td>
+                <td>charity gag</td>
+                <td>180</td>
+                <td>hospital</td>
+            </tr>
+            <tr>
+                <td>Thank You!</td>
+                <td>Soul Patch</td>
+                <td>Blimp utopia</td>
+                <td>zip lines, fish food, odd guests, raisin woman</td>
+                <td>trivia event</td>
+                <td>220</td>
+                <td>blimp</td>
+            </tr>
+            <tr>
+                <td>Kevin?</td>
+                <td>Blowjay</td>
+                <td>Footlocker cold spot</td>
+                <td>soda, Sunny D, VIP football jellyfish</td>
+                <td>password: YES</td>
+                <td>130</td>
+                <td>mall</td>
+            </tr>
+            <tr>
+                <td>Wee Little Baby</td>
+                <td>Sinbad-ish</td>
+                <td>Historic lunatic club</td>
+                <td>freckles, potato people, Heprechauns, Hoombas</td>
+                <td>human Roombas</td>
+                <td>400</td>
+                <td>indoor</td>
+            </tr>
+            <tr>
+                <td>Scampi</td>
+                <td>D-Bag</td>
+                <td>Statue-side den</td>
+                <td>zip drives, gozers, pop acts, drowned albino, build-a-bear</td>
+                <td>furtlenecks</td>
+                <td>120</td>
+                <td>island</td>
+            </tr>
+            <tr>
+                <td>[insect noise]</td>
+                <td>Brooks</td>
+                <td>Surreal set</td>
+                <td>backpacks, sea lions, rental car, odd cameo</td>
+                <td>not Crocs</td>
+                <td>200</td>
+                <td>studio</td>
+            </tr>
+            <tr>
+                <td>Hellooo</td>
+                <td>Jenjamin</td>
+                <td>Founding-father host</td>
+                <td>raffis, yeti-cabs, slowpokes, Jewish fireworks</td>
+                <td>peewwww-ehhh</td>
+                <td>250</td>
+                <td>outdoor</td>
+            </tr>
+            <tr>
+                <td>Jelly Bones!</td>
+                <td>Designer duo</td>
+                <td>Random invasion</td>
+                <td>slurpies, mushmouths, litterbugs, hobo-cops</td>
+                <td>homeless robocops</td>
+                <td>180</td>
+                <td>house</td>
+            </tr>
+            <tr>
+                <td>[cat hiss]</td>
+                <td>—</td>
+                <td>Whitefish factory</td>
+                <td>ghosts, ghouls, two-man horse, Jewish Dracula, Fraisins</td>
+                <td>human pinata</td>
+                <td>140</td>
+                <td>factory</td>
+            </tr>
+            <tr>
+                <td>Maaaaary!</td>
+                <td>Martinez</td>
+                <td>Highway club</td>
+                <td>charts, graphs, PowerPoint, gorilla kidney stone</td>
+                <td>password quote</td>
+                <td>300</td>
+                <td>highway</td>
+            </tr>
+            <tr>
+                <td>Your Mother...</td>
+                <td>—</td>
+                <td>Burned chain club</td>
+                <td>shakes all day, nurses’ shoes, nightmare music</td>
+                <td>Donald Duck nightmare</td>
+                <td>100</td>
+                <td>ruins</td>
+            </tr>
+            <tr>
+                <td>Push (Soho)</td>
+                <td>Gordon-Fisherman</td>
+                <td>Haunted diaper spot</td>
+                <td>chutes, ladders, odd concert, human fanny pack</td>
+                <td>waist midget</td>
+                <td>90</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>PANTS!</td>
+                <td>(reunion)</td>
+                <td>Bedbug bridal barn</td>
+                <td>hopscotch, double dutch, bladder implants, magic 8-balls</td>
+                <td>password: SCOTTY</td>
+                <td>400</td>
+                <td>barn</td>
+            </tr>
+
+            <!--End of actual Stefon's stuff-->
+
+            <tr>
+                <td>Tax Evasion Club</td>
+                <td>Accountant</td>
+                <td>Finance party</td>
+                <td>briefcases, fake forms, midnight audit</td>
+                <td>audit</td>
+                <td>60</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>NPC Bar</td>
+                <td>Game dev</td>
+                <td>Repeating patrons</td>
+                <td>loop dialogue, quest board, scripted lines</td>
+                <td>quests</td>
+                <td>120</td>
+                <td>arcade</td>
+            </tr>
+            <tr>
+                <td>Time Traveler Lounge</td>
+                <td>Historian</td>
+                <td>Mixed eras</td>
+                <td>togas, neon, pocket watches</td>
+                <td>no timeline</td>
+                <td>180</td>
+                <td>rooftop</td>
+            </tr>
+            <tr>
+                <td>Conspiracy Basement</td>
+                <td>Podcaster</td>
+                <td>Tinfoil rave</td>
+                <td>maps, red string, no cameras</td>
+                <td>secretive</td>
+                <td>80</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>Villain Monologue Bar</td>
+                <td>Actor</td>
+                <td>Speech drop</td>
+                <td>spotlight mic, dramatic pause, smoke</td>
+                <td>theatrics</td>
+                <td>220</td>
+                <td>theater</td>
+            </tr>
+            <tr>
+                <td>Side Quest Tavern</td>
+                <td>DM</td>
+                <td>Random tasks</td>
+                <td>dice rolls, reward tokens, side quests</td>
+                <td>XP</td>
+                <td>90</td>
+                <td>tavern</td>
+            </tr>
+            <tr>
+                <td>Sleep Deprivation Club</td>
+                <td>Student</td>
+                <td>48-hour open</td>
+                <td>coffee shots, recliners, no clocks</td>
+                <td>tired</td>
+                <td>40</td>
+                <td>24h</td>
+            </tr>
+            <tr>
+                <td>404 Club</td>
+                <td>Sysadmin</td>
+                <td>Empty venue</td>
+                <td>blank walls, error signs, empty bar</td>
+                <td>page not found</td>
+                <td>30</td>
+                <td>empty</td>
+            </tr>
+            <tr>
+                <td>Keyboard Smash</td>
+                <td>Streamer</td>
+                <td>Chaotic gaming</td>
+                <td>RGB lights, rage room, broken keys</td>
+                <td>rage room</td>
+                <td>140</td>
+                <td>arcade</td>
+            </tr>
+            <tr>
+                <td>Alien Abduction Disco</td>
+                <td>Ufologist</td>
+                <td>UFO rave</td>
+                <td>green lasers, abduction beam, alien DJs</td>
+                <td>beam entry</td>
+                <td>300</td>
+                <td>outdoor</td>
+            </tr>
+            <tr>
+                <td>Philosophy Fight Club</td>
+                <td>Grad student</td>
+                <td>Debate brawls</td>
+                <td>whiteboard, timers, mic battles</td>
+                <td>no sophistry</td>
+                <td>100</td>
+                <td>auditorium</td>
+            </tr>
+            <tr>
+                <td>Wizard Afterparty</td>
+                <td>Wizard</td>
+                <td>Magic dance</td>
+                <td>robes, runes, potion bar</td>
+                <td>no muggles</td>
+                <td>160</td>
+                <td>basement</td>
+            </tr>
+            <tr>
+                <td>Space Station Bar</td>
+                <td>Astronaut</td>
+                <td>Zero-G theme</td>
+                <td>metal walls, airlock, tethered stools</td>
+                <td>airlock</td>
+                <td>50</td>
+                <td>space</td>
+            </tr>
+            <tr>
+                <td>Speedrun Club</td>
+                <td>Speedrunner</td>
+                <td>Fast challenges</td>
+                <td>timers, leaderboards, shortcut lanes</td>
+                <td>records</td>
+                <td>110</td>
+                <td>lounge</td>
+            </tr>
+            <tr>
+                <td>Dungeon Lobby</td>
+                <td>Monster</td>
+                <td>Pre-boss hang</td>
+                <td>stone torches, loot chest, guard NPCs</td>
+                <td>loot</td>
+                <td>200</td>
+                <td>dungeon</td>
+            </tr>
+            <tr>
+                <td>Ghost Karaoke</td>
+                <td>Medium</td>
+                <td>Haunted sing</td>
+                <td>echo mics, spectral judges, creep lights</td>
+                <td>boo chorus</td>
+                <td>70</td>
+                <td>karaoke</td>
+            </tr>
+            <tr>
+                <td>Cat Conspiracy Cafe</td>
+                <td>Cat</td>
+                <td>Cats run it</td>
+                <td>cat trees, human servers, secret plans</td>
+                <td>servants</td>
+                <td>60</td>
+                <td>cafe</td>
+            </tr>
+            <tr>
+                <td>Cyberpunk Alley</td>
+                <td>Hacker</td>
+                <td>Neon street rave</td>
+                <td>neon signs, decked bikes, crypto bar</td>
+                <td>crypto</td>
+                <td>250</td>
+                <td>alley</td>
+            </tr>
+            <tr>
+                <td>Multiverse Pub</td>
+                <td>Scientist</td>
+                <td>Alt-universe guests</td>
+                <td>mirror doors, variant IDs, portal bar</td>
+                <td>meet you</td>
+                <td>130</td>
+                <td>portal</td>
+            </tr>
+            <tr>
+                <td>Office Escape Bar</td>
+                <td>HR</td>
+                <td>Corporate rebels</td>
+                <td>ties everywhere, burned memos, cubicle maze</td>
+                <td>burn memos</td>
+                <td>180</td>
+                <td>office</td>
+            </tr>
+            <tr>
+                <td>Glitch Lounge</td>
+                <td>Programmer</td>
+                <td>Reality bugs</td>
+                <td>flicker lights, repeat tracks, error sounds</td>
+                <td>glitches</td>
+                <td>120</td>
+                <td>club</td>
+            </tr>
+            <tr>
+                <td>Final Boss Club</td>
+                <td>Villain</td>
+                <td>Last level</td>
+                <td>lava lights, boss music, phase two</td>
+                <td>finale</td>
+                <td>400</td>
+                <td>arena</td>
+            </tr>
+            <tr>
+                <td>Apocalypse Bar</td>
+                <td>Prepper</td>
+                <td>End-times vibe</td>
+                <td>gas masks, canned drinks, bunker booths</td>
+                <td>survival</td>
+                <td>90</td>
+                <td>bunker</td>
+            </tr>
+            <tr>
+                <td>AI Takeover Club</td>
+                <td>Robot</td>
+                <td>Machine DJs</td>
+                <td>LED faces, algorithm sets, robot bartenders</td>
+                <td>human optional</td>
+                <td>500</td>
+                <td>robotlab</td>
+            </tr>
+            <tr>
+                <td>Backrooms Lounge</td>
+                <td>Janitor</td>
+                <td>Infinite halls</td>
+                <td>yellow lights, buzzing hum, endless doors</td>
+                <td>no exit</td>
+                <td>20</td>
+                <td>backrooms</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
